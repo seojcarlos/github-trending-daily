@@ -1,40 +1,38 @@
-# ⭐ Top repositorios del mes - November 2026
+# ⭐ Top repositorios del mes - December 2026
 
 Basado en 1 días de datos del trending diario.
 
-1. [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) ⭐ 108.669 — 1 apariciones
+1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) ⭐ 32.020 — 1 apariciones
 
-2. [lightpanda-io/browser](https://github.com/lightpanda-io/browser) ⭐ 39.751 — 1 apariciones
+2. [obra/superpowers](https://github.com/obra/superpowers) ⭐ 330.745 — 1 apariciones
 
-3. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) ⭐ 45.041 — 1 apariciones
+3. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) ⭐ 69.554 — 1 apariciones
 
-4. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) ⭐ 36.882 — 1 apariciones
+4. [jingyaogong/minimind](https://github.com/jingyaogong/minimind) ⭐ 74.399 — 1 apariciones
 
-5. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ⭐ 10.231 — 1 apariciones
+5. [cursor/plugins](https://github.com/cursor/plugins) ⭐ 20.906 — 1 apariciones
 
-6. [public-apis/public-apis](https://github.com/public-apis/public-apis) ⭐ 494.137 — 1 apariciones
+6. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ⭐ 214.694 — 1 apariciones
 
-7. [cjpais/Handy](https://github.com/cjpais/Handy) ⭐ 36.167 — 1 apariciones
+7. [nginx/nginx](https://github.com/nginx/nginx) ⭐ 34.177 — 1 apariciones
 
-8. [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) ⭐ 31.796 — 1 apariciones
+8. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) ⭐ 13.503 — 1 apariciones
 
-9. [kornia/kornia](https://github.com/kornia/kornia) ⭐ 11.626 — 1 apariciones
+9. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) ⭐ 77.303 — 1 apariciones
 
-10. [beenuar/AiSOC](https://github.com/beenuar/AiSOC) ⭐ 5.942 — 1 apariciones
+10. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 79.083 — 1 apariciones
 
-11. [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) ⭐ 12.870 — 1 apariciones
+11. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) ⭐ 15.349 — 1 apariciones
 
-12. [anomalyco/hex](https://github.com/anomalyco/hex) ⭐ 2.745 — 1 apariciones
+12. [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) ⭐ 10.280 — 1 apariciones
 
-13. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) ⭐ 9.293 — 1 apariciones
+13. [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ⭐ 17.380 — 1 apariciones
 
-14. [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) ⭐ 12.645 — 1 apariciones
+14. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) ⭐ 81.378 — 1 apariciones
 
-15. [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) ⭐ 39.917 — 1 apariciones
+15. [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) ⭐ 22.909 — 1 apariciones
 
-16. [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) ⭐ 15.165 — 1 apariciones
-
-17. [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) ⭐ 39.189 — 1 apariciones
+16. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) ⭐ 20.370 — 1 apariciones
 
 
-<!-- Última actualización: 2026-11-01T15:35:43.853321+00:00 UTC -->
+<!-- Última actualización: 2026-12-02T06:20:25.265280+00:00 UTC -->
