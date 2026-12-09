@@ -1,64 +1,40 @@
-# ⭐ Top 20 repositorios populares en GitHub - 2026-12-08
+# ⭐ Top 12 repositorios populares en GitHub - 2026-12-09
 
-1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ⭐ 62.169 (+400 hoy) `TypeScript`  
-   _Chrome DevTools for coding agents_
-
-2. [helm/helm](https://github.com/helm/helm) ⭐ 30.697 (+60 hoy) `Go`  
-   _The Kubernetes Package Manager_
-
-3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) ⭐ 9.898 (+1704 hoy) `Python`  
-   _Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one_
-
-4. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) ⭐ 83.333 (+222 hoy) `TypeScript`  
-   _🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated_
-
-5. [prettier/prettier](https://github.com/prettier/prettier) ⭐ 52.621 (+17 hoy) `JavaScript`  
-   _Prettier is an opinionated code formatter._
-
-6. [fluxcd/flux2](https://github.com/fluxcd/flux2) ⭐ 8.657 (+58 hoy) `Go`  
-   _Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit._
-
-7. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ⭐ 82.328 (+219 hoy) `Python`  
-   _Learn AI Engineering! Learn it. Build it. Ship it for others._
-
-8. [thesysdev/openui](https://github.com/thesysdev/openui) ⭐ 21.410 (+1182 hoy) `TypeScript`  
-   _The Open Standard for Generative UI_
-
-9. [elastic/elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 79.065 (+71 hoy) `Java`  
-   _Free and Open Source, Distributed, RESTful Search Engine_
-
-10. [nodejs/node](https://github.com/nodejs/node) ⭐ 123.721 (+79 hoy) `JavaScript`  
-   _Node.js JavaScript runtime ✨🐢🚀✨_
-
-11. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) ⭐ 12.887 (+1416 hoy) `Rust`  
+1. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) ⭐ 14.721 (+1585 hoy) `Rust`  
    _Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU._
 
-12. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ⭐ 9.111 (+713 hoy) `Python`  
+2. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ⭐ 9.892 (+602 hoy) `Python`  
    _Autonomous Hacking Agent for Red Team_
 
-13. [unslothai/unsloth](https://github.com/unslothai/unsloth) ⭐ 82.482 (+464 hoy) `Python`  
+3. [unslothai/unsloth](https://github.com/unslothai/unsloth) ⭐ 82.845 (+344 hoy) `Python`  
    _Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more._
 
-14. [rancher/rancher](https://github.com/rancher/rancher) ⭐ 26.186 (+58 hoy) `Go`  
+4. [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ⭐ 68.324 (+1563 hoy) `Python`  
+   _Hindsight: Agent Memory That Learns_
+
+5. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) ⭐ 83.785 (+470 hoy) `TypeScript`  
+   _🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated_
+
+6. [mksglu/context-mode](https://github.com/mksglu/context-mode) ⭐ 35.367 (+175 hoy) `JavaScript`  
+   _Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry._
+
+7. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) ⭐ 6.274 (+463 hoy) `TypeScript`  
+   _The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required._
+
+8. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) ⭐ 20.570 (+387 hoy) `Python`  
+   _Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow_
+
+9. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) ⭐ 9.749 (+241 hoy) `Python`  
+   _Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies._
+
+10. [rancher/rancher](https://github.com/rancher/rancher) ⭐ 26.360 (+168 hoy) `Go`  
    _Complete container management platform_
 
-15. [goharbor/harbor](https://github.com/goharbor/harbor) ⭐ 29.986 (+22 hoy) `Go`  
-   _Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing._
+11. [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) ⭐ 9.656 (+217 hoy) `CSS`  
+   _ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights._
 
-16. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) ⭐ 9.280 (+54 hoy) `C++`  
-   _Mesh optimization library that makes meshes smaller and faster to render_
-
-17. [jesdga95/basalt](https://github.com/jesdga95/basalt) ⭐ 4.529 (+616 hoy) `C++`  
-   _Local inference engine optimized for NVIDIA Blackwell_
-
-18. [prometheus/prometheus](https://github.com/prometheus/prometheus) ⭐ 68.368 (+42 hoy) `Go`  
-   _The Prometheus monitoring system and time series database._
-
-19. [grafana/loki](https://github.com/grafana/loki) ⭐ 29.478 (+28 hoy) `Go`  
-   _Like Prometheus, but for logs._
-
-20. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) ⭐ 32.696 (+576 hoy) `JavaScript`  
-   _Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives._
+12. [elastic/elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 79.207 (+196 hoy) `Java`  
+   _Free and Open Source, Distributed, RESTful Search Engine_
 
 
-<!-- Última actualización: 2026-12-08T20:07:00.439328+00:00 UTC -->
+<!-- Última actualización: 2026-12-09T23:13:06.457848+00:00 UTC -->
