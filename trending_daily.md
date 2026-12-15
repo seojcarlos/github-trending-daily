@@ -1,40 +1,43 @@
-# ⭐ Top 12 repositorios populares en GitHub - 2026-12-13
+# ⭐ Top 13 repositorios populares en GitHub - 2026-12-15
 
-1. [mksglu/context-mode](https://github.com/mksglu/context-mode) ⭐ 38.999 (+1067 hoy) `JavaScript`  
+1. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ⭐ 104.805 (+1514 hoy) `TypeScript`  
+   _Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen._
+
+2. [mksglu/context-mode](https://github.com/mksglu/context-mode) ⭐ 40.500 (+1527 hoy) `JavaScript`  
    _Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry._
 
-2. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 211.894 (+1323 hoy) `JavaScript`  
-   _Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote._
-
-3. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) ⭐ 87.003 (+835 hoy) `JavaScript`  
-   _A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings_
-
-4. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) ⭐ 11.562 (+1651 hoy) `TypeScript`  
-   _跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls_
-
-5. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ⭐ 94.131 (+606 hoy) `TypeScript`  
-   _Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk._
-
-6. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) ⭐ 53.374 (+78 hoy) `TypeScript`  
-   _Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production._
-
-7. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) ⭐ 40.169 (+193 hoy) `Rust`  
-   _Hundreds of models &amp; providers. One command to find what runs on your hardware._
-
-8. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) ⭐ 271.643 (+579 hoy) `Python`  
-   _The agent that grows with you_
-
-9. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) ⭐ 49.052 (+65 hoy) `Python`  
-   _Kronos: A Foundation Model for the Language of Financial Markets_
-
-10. [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) ⭐ 10.274 (+27 hoy) `Python`  
-   _Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline._
-
-11. [antoniaci/blackbird](https://github.com/antoniaci/blackbird) ⭐ 10.832 (+61 hoy) `Python`  
-   _An OSINT tool to search for accounts by username and email in social networks._
-
-12. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) ⭐ 4.163 (+247 hoy) `Go`  
+3. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) ⭐ 5.085 (+768 hoy) `Go`  
    _Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot._
 
+4. [horizon-rust/horizon](https://github.com/horizon-rust/horizon) ⭐ 13.126 (+85 hoy) `Rust`  
+   _Minecraft 26.3 rewritten in Rust._
 
-<!-- Última actualización: 2026-12-13T23:35:19.318616+00:00 UTC -->
+5. [openai/skills](https://github.com/openai/skills) ⭐ 29.959 (+95 hoy) `Python`  
+   _Skills Catalog for Codex_
+
+6. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) ⭐ 80.143 (+496 hoy) `Python`  
+   _Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)_
+
+7. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) ⭐ 15.562 (+3377 hoy) `TypeScript`  
+   _跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls_
+
+8. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) ⭐ 40.847 (+547 hoy) `Rust`  
+   _Hundreds of models &amp; providers. One command to find what runs on your hardware._
+
+9. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) ⭐ 54.179 (+673 hoy) `TypeScript`  
+   _Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production._
+
+10. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) ⭐ 272.403 (+671 hoy) `Python`  
+   _The agent that grows with you_
+
+11. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ⭐ 42.665 (+45 hoy) `C++`  
+   _qBittorrent BitTorrent client_
+
+12. [openai/openai-cookbook](https://github.com/openai/openai-cookbook) ⭐ 78.207 (+61 hoy) `Jupyter Notebook`  
+   _Examples and guides for using the OpenAI API_
+
+13. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) ⭐ 157.930 (+174 hoy) `C`  
+   _Display and control your Android device_
+
+
+<!-- Última actualización: 2026-12-15T04:42:06.829971+00:00 UTC -->
