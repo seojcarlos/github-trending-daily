@@ -1,56 +1,56 @@
-# ⭐ Top repositorios de la semana - 2026-12-07
+# ⭐ Top repositorios de la semana - 2026-12-15
 
-Basado en 6 días de datos del trending diario.
+Basado en 5 días de datos del trending diario.
 
-1. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) ⭐ 92.035 — 4 apariciones
+1. [mksglu/context-mode](https://github.com/mksglu/context-mode) ⭐ 40.500 — 5 apariciones
 
-2. [thesysdev/openui](https://github.com/thesysdev/openui) ⭐ 20.465 — 4 apariciones
+2. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) ⭐ 272.403 — 4 apariciones
 
-3. [Infisical/infisical](https://github.com/Infisical/infisical) ⭐ 33.028 — 4 apariciones
+3. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) ⭐ 15.562 — 3 apariciones
 
-4. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ⭐ 61.728 — 4 apariciones
+4. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ⭐ 94.131 — 3 apariciones
 
-5. [cursor/plugins](https://github.com/cursor/plugins) ⭐ 21.834 — 4 apariciones
+5. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) ⭐ 23.892 — 3 apariciones
 
-6. [Niko1221/Strata](https://github.com/Niko1221/Strata) ⭐ 56.052 — 3 apariciones
+6. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) ⭐ 5.085 — 2 apariciones
 
-7. [unslothai/unsloth](https://github.com/unslothai/unsloth) ⭐ 82.073 — 3 apariciones
+7. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) ⭐ 40.847 — 2 apariciones
 
-8. [jundot/omlx](https://github.com/jundot/omlx) ⭐ 24.994 — 3 apariciones
+8. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) ⭐ 54.179 — 2 apariciones
 
-9. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) ⭐ 8.606 — 2 apariciones
+9. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 211.894 — 2 apariciones
 
-10. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ⭐ 8.449 — 2 apariciones
+10. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) ⭐ 87.003 — 2 apariciones
 
-11. [andrewyng/openworker](https://github.com/andrewyng/openworker) ⭐ 21.212 — 2 apariciones
+11. [zed-industries/gpui](https://github.com/zed-industries/gpui) ⭐ 5.994 — 2 apariciones
 
-12. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) ⭐ 3.479 — 2 apariciones
+12. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) ⭐ 16.501 — 2 apariciones
 
-13. [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 340.216 — 2 apariciones
+13. [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ⭐ 69.679 — 2 apariciones
 
-14. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) ⭐ 33.713 — 2 apariciones
+14. [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) ⭐ 11.004 — 2 apariciones
 
-15. [obra/superpowers](https://github.com/obra/superpowers) ⭐ 331.790 — 2 apariciones
+15. [elastic/elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 79.430 — 2 apariciones
 
-16. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) ⭐ 70.222 — 2 apariciones
+16. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) ⭐ 7.404 — 2 apariciones
 
-17. [jingyaogong/minimind](https://github.com/jingyaogong/minimind) ⭐ 75.075 — 2 apariciones
+17. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ⭐ 104.805 — 1 apariciones
 
-18. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ⭐ 215.790 — 2 apariciones
+18. [horizon-rust/horizon](https://github.com/horizon-rust/horizon) ⭐ 13.126 — 1 apariciones
 
-19. [nginx/nginx](https://github.com/nginx/nginx) ⭐ 34.295 — 2 apariciones
+19. [openai/skills](https://github.com/openai/skills) ⭐ 29.959 — 1 apariciones
 
-20. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) ⭐ 13.661 — 2 apariciones
+20. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) ⭐ 80.143 — 1 apariciones
 
-21. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) ⭐ 78.207 — 2 apariciones
+21. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ⭐ 42.665 — 1 apariciones
 
-22. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 79.883 — 2 apariciones
+22. [openai/openai-cookbook](https://github.com/openai/openai-cookbook) ⭐ 78.207 — 1 apariciones
 
-23. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) ⭐ 15.918 — 2 apariciones
+23. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) ⭐ 157.930 — 1 apariciones
 
-24. [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) ⭐ 10.754 — 2 apariciones
+24. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) ⭐ 49.052 — 1 apariciones
 
-25. [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ⭐ 17.787 — 2 apariciones
+25. [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) ⭐ 10.274 — 1 apariciones
 
 
-<!-- Última actualización: 2026-12-07T22:23:51.116438+00:00 UTC -->
+<!-- Última actualización: 2026-12-15T05:59:03.922213+00:00 UTC -->
