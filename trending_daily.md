@@ -1,43 +1,46 @@
-# ⭐ Top 13 repositorios populares en GitHub - 2026-12-18
+# ⭐ Top 14 repositorios populares en GitHub - 2026-12-19
 
-1. [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 351.652 (+1242 hoy) `Shell`  
-   _Skills for Real Engineers. Straight from my .agents directory._
+1. [google/GNM](https://github.com/google/GNM) ⭐ 2.440 (+329 hoy) `Python`  
+   _An open ecosystem of parametric human models and perception stacks, starting with GNM Head._
 
-2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) ⭐ 3.485 (+768 hoy) `TypeScript`  
+2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) ⭐ 4.734 (+1319 hoy) `TypeScript`  
    _Cinematic launch films and motion design from code, directed by your coding agent._
 
-3. [openai/plugins](https://github.com/openai/plugins) ⭐ 11.838 (+1117 hoy) `JavaScript`  
-   _OpenAI Plugins_
+3. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ⭐ 51.870 (+83 hoy) `Python`  
+   _3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins._
 
-4. [php/php-src](https://github.com/php/php-src) ⭐ 41.951 (+17 hoy) `C`  
-   _The PHP Interpreter_
+4. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) ⭐ 311 (+12 hoy) `JavaScript`  
+   _The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required._
 
-5. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) ⭐ 6.396 (+711 hoy) `Python`  
-   _Skills for the Gemini API, SDK and model/agent interactions_
+5. [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 352.664 (+1170 hoy) `Shell`  
+   _Skills for Real Engineers. Straight from my .agents directory._
 
-6. [commaai/openpilot](https://github.com/commaai/openpilot) ⭐ 65.671 (+715 hoy) `Python`  
+6. [commaai/openpilot](https://github.com/commaai/openpilot) ⭐ 66.028 (+383 hoy) `Python`  
    _openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars._
 
-7. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) ⭐ 73.183 (+1179 hoy) `HTML`  
-   _from vibe coding to agentic engineering - practice makes claude perfect_
-
-8. [obra/superpowers](https://github.com/obra/superpowers) ⭐ 340.196 (+715 hoy) `Shell`  
-   _An agentic skills framework &amp; software development methodology that works._
-
-9. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) ⭐ 3.835 (+137 hoy) `Java`  
-   _Open, Multi-modal Catalog for Data &amp; AI_
-
-10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) ⭐ 10.324 (+16 hoy) `Rust`  
+7. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) ⭐ 10.861 (+598 hoy) `Rust`  
    _Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola._
 
-11. [aquasecurity/trivy](https://github.com/aquasecurity/trivy) ⭐ 41.007 (+320 hoy) `Go`  
-   _Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more_
-
-12. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) ⭐ 3.474 (+136 hoy) `Python`  
-   _Community maintained hardware plugin for vLLM on Huawei Ascend_
-
-13. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) ⭐ 3.702 (+37 hoy) `Python`  
+8. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) ⭐ 3.977 (+305 hoy) `Python`  
    _PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models_
 
+9. [antirez/ds4](https://github.com/antirez/ds4) ⭐ 24.772 (+75 hoy) `C`  
+   _DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm_
 
-<!-- Última actualización: 2026-12-18T14:47:30.538189+00:00 UTC -->
+10. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) ⭐ 15.465 (+654 hoy) `Python`  
+   _HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities._
+
+11. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) ⭐ 14.771 (+245 hoy) `Swift`  
+   _Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network._
+
+12. [immich-app/immich](https://github.com/immich-app/immich) ⭐ 122.008 (+197 hoy) `TypeScript`  
+   _High performance self-hosted photo and video management solution._
+
+13. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) ⭐ 6.860 (+464 hoy) `Python`  
+   _Skills for the Gemini API, SDK and model/agent interactions_
+
+14. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ⭐ 40.387 (+62 hoy) `Python`  
+   _"Vibe-Trading: Your Personal Trading Agent"_
+
+
+<!-- Última actualización: 2026-12-19T13:55:51.867678+00:00 UTC -->
