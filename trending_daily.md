@@ -1,58 +1,46 @@
-# ⭐ Top 18 repositorios populares en GitHub - 2026-12-24
+# ⭐ Top 14 repositorios populares en GitHub - 2026-12-25
 
-1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 169.446 (+1267 hoy) `Python`  
-   _An AI skill that provides design intelligence for building professional UI/UX across multiple platforms._
+1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⭐ 76.960 (+2386 hoy) `Dart`  
+   _dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。_
 
-2. [google-gemini/demolab](https://github.com/google-gemini/demolab) ⭐ 9.110 (+550 hoy) `JavaScript`  
+2. [google-gemini/demolab](https://github.com/google-gemini/demolab) ⭐ 9.923 (+882 hoy) `JavaScript`  
    _Skills, prompts, and scripts used to build and reproduce Gemini model demos_
 
-3. [google/skills](https://github.com/google/skills) ⭐ 27.282 (+265 hoy) `Python`  
-   _Agent Skills for Google products and technologies_
-
-4. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) ⭐ 11.907 (+1654 hoy) `Python`  
-   _NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines._
-
-5. [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129.247 (+424 hoy) `TypeScript`  
-   _AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI_
-
-6. [stablyai/orca](https://github.com/stablyai/orca) ⭐ 210.143 (+3007 hoy) `TypeScript`  
-   _Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime._
-
-7. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) ⭐ 9.511 (+851 hoy) `Python`  
-   _Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode._
-
-8. [f/prompts.chat](https://github.com/f/prompts.chat) ⭐ 180.863 (+146 hoy) `MDX`  
-   _f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy._
-
-9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) ⭐ 101.677 (+447 hoy) `Python`  
-   _real time face swap and one-click video deepfake with only a single image_
-
-10. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) ⭐ 60.687 (+440 hoy) `Go`  
+3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) ⭐ 61.133 (+455 hoy) `Go`  
    _Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible._
 
-11. [BerriAI/litellm](https://github.com/BerriAI/litellm) ⭐ 65.710 (+80 hoy) `Python`  
-   _The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]_
+4. [mlflow/mlflow](https://github.com/mlflow/mlflow) ⭐ 30.183 (+95 hoy) `Python`  
+   _The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data._
 
-12. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) ⭐ 13.984 (+378 hoy) `Rust`  
-   _Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola._
+5. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 171.302 (+1963 hoy) `Python`  
+   _An AI skill that provides design intelligence for building professional UI/UX across multiple platforms._
 
-13. [anthropics/skills](https://github.com/anthropics/skills) ⭐ 211.623 (+417 hoy) `Python`  
-   _Public repository for Agent Skills_
+6. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) ⭐ 11.007 (+1522 hoy) `Python`  
+   _Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode._
 
-14. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) ⭐ 110.542 (+1050 hoy) `TypeScript`  
-   _The best way to control Claude Code, Codex and more from any computer or phone_
+7. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ⭐ 3.589 (+293 hoy) `C`  
+   _Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud._
 
-15. [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) ⭐ 8.211 (+429 hoy) `TypeScript`  
-   _A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container._
+8. [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) ⭐ 9.558 (+55 hoy) `TypeScript`  
+   _DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装_
 
-16. [pydantic/monty](https://github.com/pydantic/monty) ⭐ 9.779 (+124 hoy) `Rust`  
+9. [pydantic/monty](https://github.com/pydantic/monty) ⭐ 10.087 (+281 hoy) `Rust`  
    _A secure Python sandbox, written in Rust, for code written by AI._
 
-17. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) ⭐ 16.660 (+360 hoy) `Python`  
-   _📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达_
+10. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) ⭐ 2.272 (+396 hoy) `Go`  
+   _Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account._
 
-18. [x119/OpenIHU](https://github.com/x119/OpenIHU) ⭐ 194 (+37 hoy) `Python`  
-   _Take control of your Volvo._
+11. [thesysdev/openui](https://github.com/thesysdev/openui) ⭐ 25.642 (+301 hoy) `TypeScript`  
+   _The Open Standard for Generative UI_
+
+12. [BerriAI/litellm](https://github.com/BerriAI/litellm) ⭐ 65.966 (+267 hoy) `Python`  
+   _The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]_
+
+13. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) ⭐ 7.265 (+127 hoy) `Python`  
+   _Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser._
+
+14. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) ⭐ 111.798 (+1283 hoy) `TypeScript`  
+   _The best way to control Claude Code, Codex and more from any computer or phone_
 
 
-<!-- Última actualización: 2026-12-24T15:31:13.037613+00:00 UTC -->
+<!-- Última actualización: 2026-12-25T15:32:57.987408+00:00 UTC -->
