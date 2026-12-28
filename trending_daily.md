@@ -1,40 +1,34 @@
-# ⭐ Top 12 repositorios populares en GitHub - 2026-12-27
+# ⭐ Top 10 repositorios populares en GitHub - 2026-12-28
 
-1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) ⭐ 20.553 (+1578 hoy) `Python`  
-   _📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达_
-
-2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) ⭐ 8.660 (+770 hoy) `Python`  
+1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) ⭐ 10.461 (+1490 hoy) `Python`  
    _Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser._
 
-3. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) ⭐ 126.086 (+1925 hoy) `Python`  
-   _Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees._
+2. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) ⭐ 22.421 (+1851 hoy) `Python`  
+   _📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达_
 
-4. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) ⭐ 7.708 (+679 hoy) `Python`  
-   _Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT._
+3. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) ⭐ 3.340 (+873 hoy) `Rust`  
+   _Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端_
 
-5. [google/or-tools](https://github.com/google/or-tools) ⭐ 15.760 (+645 hoy) `C++`  
-   _Google's Operations Research tools:_
+4. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ⭐ 27.595 (+1547 hoy) `Python`  
+   _Autonomous Hacking Agent for Red Team_
 
-6. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) ⭐ 86.868 (+962 hoy) `Python`  
-   _Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows._
-
-7. [google-gemini/demolab](https://github.com/google-gemini/demolab) ⭐ 11.105 (+505 hoy) `JavaScript`  
-   _Skills, prompts, and scripts used to build and reproduce Gemini model demos_
-
-8. [openai/whisper](https://github.com/openai/whisper) ⭐ 116.015 (+249 hoy) `Python`  
-   _Robust Speech Recognition via Large-Scale Weak Supervision_
-
-9. [HeyPuter/everything](https://github.com/HeyPuter/everything) ⭐ 13.488 (+1465 hoy) `JavaScript`  
-   _We're rebuilding and open-sourcing the world’s software from scratch._
-
-10. [agegr/pi-web](https://github.com/agegr/pi-web) ⭐ 9.461 (+196 hoy) `TypeScript`  
-   _Web UI for the pi coding agent_
-
-11. [lusor-ai/lusor](https://github.com/lusor-ai/lusor) ⭐ 1.418 (+46 hoy) `TypeScript`  
-   _Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale._
-
-12. [NVIDIA/warp](https://github.com/NVIDIA/warp) ⭐ 7.854 (+208 hoy) `Python`  
+5. [NVIDIA/warp](https://github.com/NVIDIA/warp) ⭐ 8.569 (+680 hoy) `Python`  
    _A Python framework for GPU-accelerated simulation, robotics, and machine learning._
 
+6. [lusor-ai/lusor](https://github.com/lusor-ai/lusor) ⭐ 2.434 (+922 hoy) `TypeScript`  
+   _Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale._
 
-<!-- Última actualización: 2026-12-27T15:10:49.259027+00:00 UTC -->
+7. [google/or-tools](https://github.com/google/or-tools) ⭐ 16.414 (+604 hoy) `C++`  
+   _Google's Operations Research tools:_
+
+8. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) ⭐ 128.367 (+2228 hoy) `Python`  
+   _Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees._
+
+9. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) ⭐ 88.089 (+1076 hoy) `Python`  
+   _Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows._
+
+10. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) ⭐ 8.731 (+911 hoy) `Python`  
+   _Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT._
+
+
+<!-- Última actualización: 2026-12-28T18:45:43.725397+00:00 UTC -->
