@@ -1,56 +1,56 @@
-# ⭐ Top repositorios de la semana - 2026-12-21
+# ⭐ Top repositorios de la semana - 2026-12-28
 
 Basado en 7 días de datos del trending diario.
 
-1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) ⭐ 8.415 — 4 apariciones
+1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 172.523 — 5 apariciones
 
-2. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) ⭐ 12.347 — 4 apariciones
+2. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) ⭐ 61.622 — 5 apariciones
 
-3. [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 352.664 — 4 apariciones
+3. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) ⭐ 10.461 — 4 apariciones
 
-4. [google/GNM](https://github.com/google/GNM) ⭐ 6.194 — 3 apariciones
+4. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) ⭐ 22.421 — 4 apariciones
 
-5. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) ⭐ 1.114 — 3 apariciones
+5. [google-gemini/demolab](https://github.com/google-gemini/demolab) ⭐ 11.105 — 4 apariciones
 
-6. [commaai/openpilot](https://github.com/commaai/openpilot) ⭐ 66.028 — 3 apariciones
+6. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) ⭐ 12.332 — 4 apariciones
 
-7. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) ⭐ 6.860 — 3 apariciones
+7. [google/or-tools](https://github.com/google/or-tools) ⭐ 16.414 — 3 apariciones
 
-8. [openai/plugins](https://github.com/openai/plugins) ⭐ 11.838 — 3 apariciones
+8. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) ⭐ 88.089 — 3 apariciones
 
-9. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) ⭐ 73.183 — 3 apariciones
+9. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) ⭐ 8.731 — 3 apariciones
 
-10. [aquasecurity/trivy](https://github.com/aquasecurity/trivy) ⭐ 41.007 — 3 apariciones
+10. [google/skills](https://github.com/google/skills) ⭐ 27.282 — 3 apariciones
 
-11. [openhackai/OpenHack](https://github.com/openhackai/OpenHack) ⭐ 3.803 — 2 apariciones
+11. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) ⭐ 11.907 — 3 apariciones
 
-12. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ⭐ 132.793 — 2 apariciones
+12. [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129.247 — 3 apariciones
 
-13. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ⭐ 41.500 — 2 apariciones
+13. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) ⭐ 13.984 — 3 apariciones
 
-14. [1jehuang/jcode](https://github.com/1jehuang/jcode) ⭐ 23.360 — 2 apariciones
+14. [NVIDIA/warp](https://github.com/NVIDIA/warp) ⭐ 8.569 — 2 apariciones
 
-15. [antirez/ds4](https://github.com/antirez/ds4) ⭐ 24.964 — 2 apariciones
+15. [lusor-ai/lusor](https://github.com/lusor-ai/lusor) ⭐ 2.434 — 2 apariciones
 
-16. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ⭐ 52.494 — 2 apariciones
+16. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) ⭐ 128.367 — 2 apariciones
 
-17. [immich-app/immich](https://github.com/immich-app/immich) ⭐ 122.668 — 2 apariciones
+17. [thesysdev/openui](https://github.com/thesysdev/openui) ⭐ 26.478 — 2 apariciones
 
-18. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) ⭐ 3.977 — 2 apariciones
+18. [pydantic/monty](https://github.com/pydantic/monty) ⭐ 10.087 — 2 apariciones
 
-19. [obra/superpowers](https://github.com/obra/superpowers) ⭐ 340.196 — 2 apariciones
+19. [BerriAI/litellm](https://github.com/BerriAI/litellm) ⭐ 65.966 — 2 apariciones
 
-20. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) ⭐ 3.474 — 2 apariciones
+20. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) ⭐ 111.798 — 2 apariciones
 
-21. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) ⭐ 2.937 — 2 apariciones
+21. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) ⭐ 101.677 — 2 apariciones
 
-22. [gofiber/fiber](https://github.com/gofiber/fiber) ⭐ 40.876 — 2 apariciones
+22. [google/GNM](https://github.com/google/GNM) ⭐ 8.807 — 2 apariciones
 
-23. [Zaneris/passenger](https://github.com/Zaneris/passenger) ⭐ 2.076 — 2 apariciones
+23. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) ⭐ 12.435 — 2 apariciones
 
-24. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ⭐ 18.729 — 2 apariciones
+24. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ⭐ 54.603 — 2 apariciones
 
-25. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ⭐ 108.272 — 2 apariciones
+25. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ⭐ 42.927 — 2 apariciones
 
 
-<!-- Última actualización: 2026-12-21T18:31:35.042058+00:00 UTC -->
+<!-- Última actualización: 2026-12-28T19:40:27.511627+00:00 UTC -->
