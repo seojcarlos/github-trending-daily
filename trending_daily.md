@@ -1,52 +1,37 @@
-# ⭐ Top 16 repositorios populares en GitHub - 2026-12-30
+# ⭐ Top 11 repositorios populares en GitHub - 2026-12-31
 
-1. [cursor/plugins](https://github.com/cursor/plugins) ⭐ 32.070 (+2631 hoy) `TypeScript`  
-   _Cursor plugin specification and official plugins_
-
-2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) ⭐ 14.485 (+2252 hoy) `Python`  
+1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) ⭐ 15.667 (+1251 hoy) `Python`  
    _Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser._
 
-3. [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 361.972 (+1703 hoy) `Shell`  
+2. [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 363.309 (+1482 hoy) `Shell`  
    _Skills for Real Engineers. Straight from my .agents directory._
 
-4. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) ⭐ 46.462 (+487 hoy) `Python`  
-   _VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning_
+3. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) ⭐ 55.838 (+178 hoy) `TypeScript`  
+   _Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production._
 
-5. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) ⭐ 133.702 (+1077 hoy) `Rust`  
-   _The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships._
-
-6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ⭐ 31.562 (+2028 hoy) `Python`  
-   _Autonomous Hacking Agent for Red Team_
-
-7. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ⭐ 97.069 (+626 hoy) `Go`  
-   _RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure._
-
-8. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) ⭐ 5.746 (+978 hoy) `HTML`  
-   _Paused. Updates: thisnick.me/updates_
-
-9. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ⭐ 69.711 (+375 hoy) `JavaScript`  
-   _Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering._
-
-10. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) ⭐ 89.425 (+487 hoy) `Python`  
+4. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) ⭐ 90.344 (+971 hoy) `Python`  
    _Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows._
 
-11. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ⭐ 226.009 (+504 hoy) `TypeScript`  
+5. [soxoj/maigret](https://github.com/soxoj/maigret) ⭐ 42.729 (+134 hoy) `Python`  
+   _🕵️‍♂️ Collect a dossier on a person by username from 30K websites_
+
+6. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ⭐ 227.067 (+1192 hoy) `TypeScript`  
    _Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else._
 
-12. [obra/superpowers](https://github.com/obra/superpowers) ⭐ 345.923 (+584 hoy) `Shell`  
-   _An agentic skills framework &amp; software development methodology that works._
+7. [shinyobjectz/raea](https://github.com/shinyobjectz/raea) ⭐ 9.187 (+430 hoy) `TypeScript`  
+   _Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows._
 
-13. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) ⭐ 5.390 (+1217 hoy) `Rust`  
-   _UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series._
+8. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) ⭐ 8.664 (+22 hoy) `Go`  
+   _🪓 An orchestration engine for background tasks, AI agents, and durable workflows_
 
-14. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) ⭐ 2.636 (+600 hoy) `Python`  
-   _Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP)._
+9. [bytedance/deer-flow](https://github.com/bytedance/deer-flow) ⭐ 88.110 (+403 hoy) `Python`  
+   _An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours._
 
-15. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) ⭐ 277.989 (+779 hoy) `Python`  
-   _The agent that grows with you_
+10. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) ⭐ 7.299 (+1777 hoy) `Rust`  
+   _UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series._
 
-16. [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) ⭐ 32.542 (+1158 hoy)  
-   _LIST OF ALL MY JAILBREAKS_
+11. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) ⭐ 27.933 (+208 hoy) `Python`  
+   _See, listen, and speak while thinking and acting._
 
 
-<!-- Última actualización: 2026-12-30T15:53:25.296987+00:00 UTC -->
+<!-- Última actualización: 2026-12-31T16:06:51.123422+00:00 UTC -->
