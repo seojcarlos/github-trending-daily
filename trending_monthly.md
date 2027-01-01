@@ -1,38 +1,36 @@
-# ⭐ Top repositorios del mes - December 2026
+# ⭐ Top repositorios del mes - January 2027
 
 Basado en 1 días de datos del trending diario.
 
-1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) ⭐ 32.020 — 1 apariciones
+1. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) ⭐ 8.960 — 1 apariciones
 
-2. [obra/superpowers](https://github.com/obra/superpowers) ⭐ 330.745 — 1 apariciones
+2. [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 364.351 — 1 apariciones
 
-3. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) ⭐ 69.554 — 1 apariciones
+3. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ⭐ 227.993 — 1 apariciones
 
-4. [jingyaogong/minimind](https://github.com/jingyaogong/minimind) ⭐ 74.399 — 1 apariciones
+4. [t8y2/motty](https://github.com/t8y2/motty) ⭐ 6.741 — 1 apariciones
 
-5. [cursor/plugins](https://github.com/cursor/plugins) ⭐ 20.906 — 1 apariciones
+5. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) ⭐ 42.339 — 1 apariciones
 
-6. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ⭐ 214.694 — 1 apariciones
+6. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) ⭐ 28.260 — 1 apariciones
 
-7. [nginx/nginx](https://github.com/nginx/nginx) ⭐ 34.177 — 1 apariciones
+7. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) ⭐ 56.274 — 1 apariciones
 
-8. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) ⭐ 13.503 — 1 apariciones
+8. [soxoj/maigret](https://github.com/soxoj/maigret) ⭐ 43.465 — 1 apariciones
 
-9. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) ⭐ 77.303 — 1 apariciones
+9. [google/osv-scanner](https://github.com/google/osv-scanner) ⭐ 12.466 — 1 apariciones
 
-10. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 79.083 — 1 apariciones
+10. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) ⭐ 73.482 — 1 apariciones
 
-11. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) ⭐ 15.349 — 1 apariciones
+11. [unslothai/unsloth](https://github.com/unslothai/unsloth) ⭐ 86.440 — 1 apariciones
 
-12. [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) ⭐ 10.280 — 1 apariciones
+12. [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) ⭐ 14.556 — 1 apariciones
 
-13. [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ⭐ 17.380 — 1 apariciones
+13. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) ⭐ 9.000 — 1 apariciones
 
-14. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) ⭐ 81.378 — 1 apariciones
+14. [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) ⭐ 5.568 — 1 apariciones
 
-15. [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) ⭐ 22.909 — 1 apariciones
-
-16. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) ⭐ 20.370 — 1 apariciones
+15. [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) ⭐ 56.335 — 1 apariciones
 
 
-<!-- Última actualización: 2026-12-02T06:20:25.265280+00:00 UTC -->
+<!-- Última actualización: 2027-01-01T16:59:40.109284+00:00 UTC -->
